@@ -90,3 +90,5 @@ void loop() {
 > Caso o dispositivo não responda ao comando de ping, verifique se o firewall do roteador está bloqueando comunicações ICMP internas ou se o cabo de rede está devidamente crimpado e conectado.
 
 ---
+
+## Foto do equipamento
